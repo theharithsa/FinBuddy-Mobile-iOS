@@ -8,8 +8,8 @@ permissions:
 jobs:
   checks:
     name: iOS source checks
-    runs-on: macos-latest
-    timeout-minutes: 10
+    runs-on: macos-26
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -23,3 +23,34 @@ jobs:
         run: |
           xcrun swiftc FinBuddy/Ledger.swift FinBuddy/Planning.swift scripts/LedgerChecks.swift -o "$RUNNER_TEMP/ledger-checks"
           "$RUNNER_TEMP/ledger-checks"
+
+      - name: Verify isolated workspace and offline recovery on iOS
+        env:
+          FB_WORK: ${{ runner.temp }}/finbuddy-ios-ci
+        run: |
+          mkdir -p "$FB_WORK/src/FinBuddy"
+          cp Config/Dynatrace.example.plist "$FB_WORK/src/FinBuddy/Dynatrace.plist"
+          device=$(xcrun simctl list devices available -j | python3 -c '
+          import json
+          import sys
+          runtimes = json.load(sys.stdin)["devices"]
+          for runtime in sorted(runtimes, reverse=True):
+              if ".iOS-" not in runtime or int(runtime.split(".iOS-")[1].split("-")[0]) < 26:
+                  continue
+              match = next((d["udid"] for d in runtimes[runtime] if d["name"].startswith("iPhone")), None)
+              if match:
+                  print(match)
+                  break
+          else:
+              raise SystemExit("No iOS 26 or later iPhone simulator is available")
+          ')
+          export FB_DESTINATION="platform=iOS Simulator,id=$device"
+          bash scripts/test.sh test CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= ENABLE_DEBUG_DYLIB=NO \
+            EXCLUDED_SOURCE_FILE_NAMES=GoogleService-Info.plist \
+            -resultBundlePath "$RUNNER_TEMP/FinBuddyCI.xcresult" \
+            -only-testing:FinBuddyTests/LedgerTests/testPermissionsAndIdentifiers \
+            -only-testing:FinBuddyTests/PrivateModeTests/testOfflineReceiptAndLedgerPersistence \
+            -only-testing:FinBuddyUITests/FlowTests/testGoogleWelcomeWithoutCredentialFields \
+            -only-testing:FinBuddyUITests/FlowTests/testDevicePersistenceAndSampleIsolation
+          xcrun xcresulttool get test-results summary --path "$RUNNER_TEMP/FinBuddyCI.xcresult" \
+            | python3 -c 'import json,sys; result=json.load(sys.stdin); print(json.dumps({key:result[key] for key in ("passedTests","failedTests","skippedTests")})); sys.exit(not (result["passedTests"] == 4 and result["failedTests"] == 0 and result["skippedTests"] == 0))'

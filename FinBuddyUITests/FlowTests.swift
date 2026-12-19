@@ -203,10 +203,12 @@ import XCTest
         type("name","Salary")
         tap("save")
         expect("₹50,000")
+        XCUIDevice.shared.press(.home)
         app.terminate()
         app.launchArguments.removeAll { $0 == "-fresh" }
         app.launch()
-        expect("₹50,000")
+        XCTAssertTrue(app.staticTexts["₹50,000"].firstMatch.waitForExistence(timeout: 25),
+                      "Private balance should be restored after relaunch.")
         tap("profile")
         tap("leave")
         tap("Continue")
