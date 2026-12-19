@@ -65,3 +65,5 @@ Verify the signature, embedded profile, bundle version, configuration and compil
 ## Pull request simulator verification
 
 The required iOS source checks job also runs selected ledger and private workspace journeys on an iOS 26 or later simulator. CI uses the staged app, the example Dynatrace plist and no Firebase or distribution credential. A passing simulator receipt covers the tests listed in the workflow. Use the separate authorized device, store and tenant checks for release evidence.
+
+For the simulator CI command, exclude GoogleService-Info.plist and disable Xcode’s debug preview dylib. This runs the offline source path with the existing example plist.
