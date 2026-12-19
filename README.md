@@ -127,3 +127,5 @@ From the iOS project run `bash scripts/emulator.sh`. It checks all four local se
 | Evidence | Before and after screenshots, native recording and verification |
 
 FinBuddy artwork and the ported FinVision calculations retain their license notices under FinBuddy/.
+
+Run the ledger checks locally with `xcrun swiftc FinBuddy/Ledger.swift FinBuddy/Planning.swift scripts/LedgerChecks.swift -o /tmp/finbuddy-ledger-checks && /tmp/finbuddy-ledger-checks`.
