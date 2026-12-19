@@ -49,8 +49,8 @@ jobs:
             EXCLUDED_SOURCE_FILE_NAMES=GoogleService-Info.plist \
             -resultBundlePath "$RUNNER_TEMP/FinBuddyCI.xcresult" \
             -only-testing:FinBuddyTests/LedgerTests/testPermissionsAndIdentifiers \
-            -only-testing:FinBuddyTests/LedgerTests/testOfflineReceiptAndLedgerPersistence \
+            -only-testing:FinBuddyTests/PrivateModeTests/testOfflineReceiptAndLedgerPersistence \
             -only-testing:FinBuddyUITests/FlowTests/testGoogleWelcomeWithoutCredentialFields \
             -only-testing:FinBuddyUITests/FlowTests/testDevicePersistenceAndSampleIsolation
           xcrun xcresulttool get test-results summary --path "$RUNNER_TEMP/FinBuddyCI.xcresult" \
-            | python3 -c 'import json,sys; result=json.load(sys.stdin); print(json.dumps({key:result[key] for key in ("passedTests","failedTests","skippedTests")})); sys.exit(not (result["passedTests"] >= 4 and result["failedTests"] == 0 and result["skippedTests"] == 0))'
+            | python3 -c 'import json,sys; result=json.load(sys.stdin); print(json.dumps({key:result[key] for key in ("passedTests","failedTests","skippedTests")})); sys.exit(not (result["passedTests"] == 4 and result["failedTests"] == 0 and result["skippedTests"] == 0))'
