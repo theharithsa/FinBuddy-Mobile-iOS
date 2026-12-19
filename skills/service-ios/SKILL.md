@@ -61,3 +61,7 @@ FB_DESTINATION='generic/platform=iOS' bash scripts/test.sh build -configuration 
 ```
 
 Verify the signature, embedded profile, bundle version, configuration and compiled assets in `$FB_WORK/Derived/Build/Products/Release-iphoneos/FinBuddy.app`. To preserve private records, install in place with the existing bundle identifier and signing team. Use `xcrun devicectl device install app` with the selected physical device and signed app. Read back the installed version, launch and confirm the process stays running. Record the exact build and exercised flows in the handoff. [Handoff](continuation.md)
+
+## Pull request simulator verification
+
+The required iOS source checks job also runs selected ledger and private workspace journeys on an iOS 26 or later simulator. CI uses the staged app, the example Dynatrace plist and no Firebase or distribution credential. A passing simulator receipt covers the tests listed in the workflow. Use the separate authorized device, store and tenant checks for release evidence.
