@@ -30,7 +30,9 @@ The shared FinBuddy scheme runs the SwiftUI instrumentor. Its wrappers can chang
 
 ## Pull requests
 
-For every change to main, update this skill or its handoff with the behavior or verification. Keep metadata synchronized with the catalog. The protected base validates the proposed merge tree. Keep both service plists local and follow [the setup instructions](../../README.md#local-configuration). Evidence paths refer to the private local archive.
+For every change to main, update this skill or its handoff with the behavior or verification. Keep metadata synchronized with the catalog. The read-only Skills updated workflow runs the validator from the base commit against the proposed merge tree. A catalog-only edit, formatting or an HTML comment will fail. For a local check after updating from main, run `python3 -I scripts/check-skills.py origin/main HEAD` on a branch that includes the current main commit.
+
+GitHub requires Skills updated, iOS source checks and GitGuardian Security Checks. The iOS job parses Swift, lints project and plist files, checks shell syntax and runs the standalone ledger tests. Use the simulator for app integration checks. When adding a CI job, update the [ruleset definition](../../.github/main-ruleset.json) and the live main ruleset with its exact check name and producer. Confirm enforcement on GitHub. Editing the JSON alone does not apply a rule. Keep both service plists local and follow [the setup instructions](../../README.md#local-configuration). Evidence paths refer to the private local archive.
 
 ## Choose verification by change
 
