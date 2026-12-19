@@ -1,44 +1,24 @@
 name: Check skill documentation
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
     types: [opened, reopened, synchronize, edited, ready_for_review]
 permissions:
   contents: read
-  statuses: write
 jobs:
   check:
+    name: Skills updated
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    env:
-      BASE: ${{ github.event.pull_request.base.sha }}
-      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-      PR: ${{ github.event.pull_request.number }}
     steps:
-      - name: Mark the proposed commit pending
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" --silent \
-            -f context='Skills updated' -f state=pending
-      # Only the protected base is checked out. Treat the proposed tree as data.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
-      - name: Check the merge result using the protected validator
-        run: |
-          git fetch --no-tags --depth=2 origin "refs/pull/$PR/merge"
-          test "$(git rev-parse FETCH_HEAD^1)" = "$BASE"
-          test "$(git rev-parse FETCH_HEAD^2)" = "$HEAD_SHA"
-          python3 -I scripts/check-skills.py "$BASE" FETCH_HEAD
-      - name: Publish result on the PR head
-        if: always()
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Compare the merge tree with the protected base
         env:
-          GH_TOKEN: ${{ github.token }}
-          RESULT: ${{ job.status }}
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          state=failure
-          if [ "$RESULT" = success ]; then state=success; fi
-          gh api "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" --silent \
-            -f context='Skills updated' -f state="$state" \
-            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          test "$(git rev-parse HEAD^1)" = "$BASE"
+          git show "$BASE:scripts/check-skills.py" > "$RUNNER_TEMP/check-skills.py"
+          python3 -I "$RUNNER_TEMP/check-skills.py" "$BASE" HEAD

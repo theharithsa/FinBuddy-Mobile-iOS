@@ -18,7 +18,8 @@
       "strict_required_status_checks_policy": true,
       "required_status_checks": [
         {"context": "Skills updated", "integration_id": 15368},
-        {"context": "iOS source checks", "integration_id": 15368}
+        {"context": "iOS source checks", "integration_id": 15368},
+        {"context": "GitGuardian Security Checks", "integration_id": 46505}
       ]
     }}
   ]

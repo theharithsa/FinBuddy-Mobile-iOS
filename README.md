@@ -4,7 +4,7 @@ A native SwiftUI app for iOS 26 and later. Use Google to sync with FinBuddy or k
 
 ## Contributing
 
-Every pull request to `main` must update the [iOS skill](skills/service-ios/SKILL.md) or [handoff](skills/service-ios/continuation.md) with the changed behavior, rationale or verification. Formatting, HTML comments and catalog-only edits do not count. Keep the skill description in sync with the catalog. Bring the branch up to date and pass **Skills updated** and **iOS source checks**. The latter parses Swift, validates project and configuration files, checks shell syntax and runs standalone ledger tests. Run the applicable simulator tests separately.
+Every pull request to `main` must update the [iOS skill](skills/service-ios/SKILL.md) or [handoff](skills/service-ios/continuation.md) with the changed behavior, rationale or verification. Formatting, HTML comments and catalog-only edits do not count. Keep the skill description in sync with the catalog. Bring the branch up to date and pass **Skills updated**, **GitGuardian Security Checks** and **iOS source checks**. The iOS job parses Swift, validates project and configuration files, checks shell syntax and runs standalone ledger tests. Run the applicable simulator tests separately.
 
 ## Local configuration
 
