@@ -1,0 +1,756 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1946C216120D14B6EACBB8D2 /* SimulatorProfiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1337F20A1ABE429E8C2663 /* SimulatorProfiles.swift */; };
+		1B4E0DB639139B2C408CEC4E /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1134B558271BB30D79D7741F /* GoogleSignInSwift */; };
+		205F7C9E6210E34FD83976B7 /* Profiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F4F548E638D83B68013A5A /* Profiles.swift */; };
+		24C28D5C77C0FB2A1E4B67AA /* FirebaseSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34AA32B1DAB398B362BA8579 /* FirebaseSyncTests.swift */; };
+		2B181F8BFEA07B76D38093AD /* ReceiptScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 653CB95CE27E89B752142E55 /* ReceiptScan.swift */; };
+		53D42B3E89B74C27A61B8701 /* CategoryIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D42B3E89B74C27A61B8702 /* CategoryIcons.swift */; };
+		2BCB8ADC74B09E07FE2283EC /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329B198F24D0607109203FFC /* Components.swift */; };
+		2C9113F2507F241743D8DB65 /* Planning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E99BA0B409615D8B39725A /* Planning.swift */; };
+		332AE6A2E6E42B971F9F6FBC /* DynatraceSessionReplay in Frameworks */ = {isa = PBXBuildFile; productRef = 7175ACCD301D83978602F105 /* DynatraceSessionReplay */; };
+		36CC7FB847A8097DFEA01F3A /* Balance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D59A5E29A8A5FFB31BFC4A7 /* Balance.swift */; };
+		385EAAF739A9EFA0FC02D4A9 /* Ledger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3119A14DE1C2ACE3ACC7742D /* Ledger.swift */; };
+		56C09A730E8162A9B2E24A9D /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = F3AC184E602EAD2085478242 /* FirebaseCore */; };
+		5A27C19C5D7B3AE54F67F652 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67D1A1AC65EFF9F459CA207 /* Brand.swift */; };
+		5DFF93A55974CD85ED4C05F6 /* LedgerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC9731F1C64DBA152C6B6D3 /* LedgerTests.swift */; };
+		63DAFF72A74A33D51CC8E559 /* Buddy.png in Resources */ = {isa = PBXBuildFile; fileRef = F4074FDA96A9C86FE1EB8EFE /* Buddy.png */; };
+		6F358C78C232F1FB5CD19FD9 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = FA951F2F397DE8B44143E8E5 /* GoogleSignIn */; };
+		72771F61023385AB56978746 /* FinBuddy-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = CD41B00076DF30ABF384E288 /* FinBuddy-LICENSE.txt */; };
+		786EA7D19D72E4E50C2E2529 /* PrivateMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CBC11D57FF413CAD44D13 /* PrivateMode.swift */; };
+		79F5DA8A962A8D86391C87D2 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = BEB840D48635CAF699ABD54E /* FirebaseStorage */; };
+		804B083614895DFAFDA6B175 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 3C20CAA15B5F5F17013312CD /* FirebaseAuth */; };
+		8C646E283C3B1D9406C0C7D4 /* Wire.swift in Sources */ = {isa = PBXBuildFile; fileRef = D79350AA12428208A4DA6451 /* Wire.swift */; };
+		8D53C0A1C078D499C690EBAB /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4637E00E2338A531358D4048 /* API.swift */; };
+		93FBB89EBC44991F3747A190 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 44B5F32027ACBC0D9F1BC9CA /* Assets.xcassets */; };
+		9A1D50F9A2374B1480106FE2 /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0AEBEAFEF639D193B3A029 /* Editor.swift */; };
+		9D2E1728D915B6FCE44C77BF /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA79E07D8793029C5B84158E /* Settings.swift */; };
+		9E50C058EE68EAE11FB6FEF7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 06BA46C1A6AED2E8B10DD84F /* FirebaseFirestore */; };
+		9F937FFE4AC39F2780B2A634 /* FinVision-MIT.txt in Resources */ = {isa = PBXBuildFile; fileRef = E2F5018BB99A97EA5A3DF1B0 /* FinVision-MIT.txt */; };
+		AE3495138416FCA20B0F2355 /* PersonalLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D541103F17FDF3A6532615BF /* PersonalLedger.swift */; };
+		AE60A51A929D05092BE6A36E /* Dynatrace.plist in Resources */ = {isa = PBXBuildFile; fileRef = E1005DBF4B6E4F8C8146EC7A /* Dynatrace.plist */; };
+		B85ABC18AF4ABF5DC3B4E26D /* Monitoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88D5CE86A4C22B0F3CEC4BAD /* Monitoring.swift */; };
+		BB361C4A2E0B6335DC45F221 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C863C46DB3A01C258F753F /* Store.swift */; };
+		BDF70295B604C28AE1F17DB6 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E06968657FA6A21138A565 /* Account.swift */; };
+		C6A72FD3D4880C793E7897E3 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6356C5E299F50CEBED8AC0 /* Home.swift */; };
+		CED9433F455013DD80DA9BE0 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E73427D6CA597045BAB2CD7E /* GoogleService-Info.plist */; };
+		D4927CB2168B84F889C18CDA /* FlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE05D9E334B57DD42AB779E9 /* FlowTests.swift */; };
+		DE591CF0EF4619C37F2D6473 /* MoneyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A9569ED0629C3FD0602287 /* MoneyViews.swift */; };
+		EE834C602EF46DE4D252F5BD /* PlanViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81367F42F99FEEEC5478E94 /* PlanViews.swift */; };
+		F3EE67F794BF838EECEAB88F /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47FA6AE605A9BCB255995AAF /* App.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BD94C641E5BC82BDC8DDE65 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B39EA2C4C5114A8718452BC4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5C49A28430DB0418397FC6B9;
+			remoteInfo = FinBuddy;
+		};
+		77DD44601FEF5197051A0DC0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B39EA2C4C5114A8718452BC4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5C49A28430DB0418397FC6B9;
+			remoteInfo = FinBuddy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1F9CBC11D57FF413CAD44D13 /* PrivateMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivateMode.swift; sourceTree = "<group>"; };
+		22C863C46DB3A01C258F753F /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		3119A14DE1C2ACE3ACC7742D /* Ledger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ledger.swift; sourceTree = "<group>"; };
+		53D42B3E89B74C27A61B8702 /* CategoryIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryIcons.swift; sourceTree = "<group>"; };
+		329B198F24D0607109203FFC /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		34AA32B1DAB398B362BA8579 /* FirebaseSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseSyncTests.swift; sourceTree = "<group>"; };
+		37E99BA0B409615D8B39725A /* Planning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planning.swift; sourceTree = "<group>"; };
+		44B5F32027ACBC0D9F1BC9CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4637E00E2338A531358D4048 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		47FA6AE605A9BCB255995AAF /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		51A9569ED0629C3FD0602287 /* MoneyViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyViews.swift; sourceTree = "<group>"; };
+		653CB95CE27E89B752142E55 /* ReceiptScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptScan.swift; sourceTree = "<group>"; };
+		7BC6CA414BE31F6E48E20DA8 /* FinBuddyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FinBuddyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		815379C2350980E67DDEFDDB /* FinBuddy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FinBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84F4F548E638D83B68013A5A /* Profiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profiles.swift; sourceTree = "<group>"; };
+		88D5CE86A4C22B0F3CEC4BAD /* Monitoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitoring.swift; sourceTree = "<group>"; };
+		9BC9731F1C64DBA152C6B6D3 /* LedgerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerTests.swift; sourceTree = "<group>"; };
+		9D59A5E29A8A5FFB31BFC4A7 /* Balance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Balance.swift; sourceTree = "<group>"; };
+		A5F81558949C9EB593B0983F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AA6356C5E299F50CEBED8AC0 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		AF24EDA1241C24965A8C1F05 /* FinBuddyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FinBuddyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE0AEBEAFEF639D193B3A029 /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		CD41B00076DF30ABF384E288 /* FinBuddy-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "FinBuddy-LICENSE.txt"; sourceTree = "<group>"; };
+		CE05D9E334B57DD42AB779E9 /* FlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowTests.swift; sourceTree = "<group>"; };
+		D541103F17FDF3A6532615BF /* PersonalLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLedger.swift; sourceTree = "<group>"; };
+		D79350AA12428208A4DA6451 /* Wire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wire.swift; sourceTree = "<group>"; };
+		D81367F42F99FEEEC5478E94 /* PlanViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanViews.swift; sourceTree = "<group>"; };
+		E1005DBF4B6E4F8C8146EC7A /* Dynatrace.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Dynatrace.plist; sourceTree = "<group>"; };
+		E2F5018BB99A97EA5A3DF1B0 /* FinVision-MIT.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "FinVision-MIT.txt"; sourceTree = "<group>"; };
+		E67D1A1AC65EFF9F459CA207 /* Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Brand.swift; sourceTree = "<group>"; };
+		E73427D6CA597045BAB2CD7E /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		EA79E07D8793029C5B84158E /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		F0E06968657FA6A21138A565 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		F4074FDA96A9C86FE1EB8EFE /* Buddy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Buddy.png; sourceTree = "<group>"; };
+		FA1337F20A1ABE429E8C2663 /* SimulatorProfiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorProfiles.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C1EBABCF52FD0EBCCEF92AC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				332AE6A2E6E42B971F9F6FBC /* DynatraceSessionReplay in Frameworks */,
+				56C09A730E8162A9B2E24A9D /* FirebaseCore in Frameworks */,
+				804B083614895DFAFDA6B175 /* FirebaseAuth in Frameworks */,
+				9E50C058EE68EAE11FB6FEF7 /* FirebaseFirestore in Frameworks */,
+				79F5DA8A962A8D86391C87D2 /* FirebaseStorage in Frameworks */,
+				6F358C78C232F1FB5CD19FD9 /* GoogleSignIn in Frameworks */,
+				1B4E0DB639139B2C408CEC4E /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08AB8C195FECBE6BA9E7B2DE /* FinBuddy */ = {
+			isa = PBXGroup;
+			children = (
+				F0E06968657FA6A21138A565 /* Account.swift */,
+				4637E00E2338A531358D4048 /* API.swift */,
+				47FA6AE605A9BCB255995AAF /* App.swift */,
+				44B5F32027ACBC0D9F1BC9CA /* Assets.xcassets */,
+				9D59A5E29A8A5FFB31BFC4A7 /* Balance.swift */,
+				E67D1A1AC65EFF9F459CA207 /* Brand.swift */,
+				F4074FDA96A9C86FE1EB8EFE /* Buddy.png */,
+				53D42B3E89B74C27A61B8702 /* CategoryIcons.swift */,
+				329B198F24D0607109203FFC /* Components.swift */,
+				E1005DBF4B6E4F8C8146EC7A /* Dynatrace.plist */,
+				BE0AEBEAFEF639D193B3A029 /* Editor.swift */,
+				CD41B00076DF30ABF384E288 /* FinBuddy-LICENSE.txt */,
+				E2F5018BB99A97EA5A3DF1B0 /* FinVision-MIT.txt */,
+				E73427D6CA597045BAB2CD7E /* GoogleService-Info.plist */,
+				AA6356C5E299F50CEBED8AC0 /* Home.swift */,
+				A5F81558949C9EB593B0983F /* Info.plist */,
+				3119A14DE1C2ACE3ACC7742D /* Ledger.swift */,
+				51A9569ED0629C3FD0602287 /* MoneyViews.swift */,
+				88D5CE86A4C22B0F3CEC4BAD /* Monitoring.swift */,
+				D541103F17FDF3A6532615BF /* PersonalLedger.swift */,
+				37E99BA0B409615D8B39725A /* Planning.swift */,
+				D81367F42F99FEEEC5478E94 /* PlanViews.swift */,
+				1F9CBC11D57FF413CAD44D13 /* PrivateMode.swift */,
+				84F4F548E638D83B68013A5A /* Profiles.swift */,
+				653CB95CE27E89B752142E55 /* ReceiptScan.swift */,
+				EA79E07D8793029C5B84158E /* Settings.swift */,
+				FA1337F20A1ABE429E8C2663 /* SimulatorProfiles.swift */,
+				22C863C46DB3A01C258F753F /* Store.swift */,
+				D79350AA12428208A4DA6451 /* Wire.swift */,
+			);
+			path = FinBuddy;
+			sourceTree = "<group>";
+		};
+		5B88DC88A96A043FFF743D28 /* FinBuddyTests */ = {
+			isa = PBXGroup;
+			children = (
+				34AA32B1DAB398B362BA8579 /* FirebaseSyncTests.swift */,
+				9BC9731F1C64DBA152C6B6D3 /* LedgerTests.swift */,
+			);
+			path = FinBuddyTests;
+			sourceTree = "<group>";
+		};
+		60BD32A648B2338724BAFD3C /* FinBuddyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				CE05D9E334B57DD42AB779E9 /* FlowTests.swift */,
+			);
+			path = FinBuddyUITests;
+			sourceTree = "<group>";
+		};
+		F59043C9BDFABA6B3AB0C47A = {
+			isa = PBXGroup;
+			children = (
+				08AB8C195FECBE6BA9E7B2DE /* FinBuddy */,
+				5B88DC88A96A043FFF743D28 /* FinBuddyTests */,
+				60BD32A648B2338724BAFD3C /* FinBuddyUITests */,
+				FBAC31336B16C4916B7996DC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBAC31336B16C4916B7996DC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				815379C2350980E67DDEFDDB /* FinBuddy.app */,
+				7BC6CA414BE31F6E48E20DA8 /* FinBuddyTests.xctest */,
+				AF24EDA1241C24965A8C1F05 /* FinBuddyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20246F960608B463856321A5 /* FinBuddyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 648A4F0204B07AF82BCCB1FD /* Build configuration list for PBXNativeTarget "FinBuddyUITests" */;
+			buildPhases = (
+				F0C7FA2DBD020356A75259D7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A120A165C827478EE454C2E6 /* PBXTargetDependency */,
+			);
+			name = FinBuddyUITests;
+			packageProductDependencies = (
+			);
+			productName = FinBuddyUITests;
+			productReference = AF24EDA1241C24965A8C1F05 /* FinBuddyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		5C49A28430DB0418397FC6B9 /* FinBuddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D87D381857248F6DCDFA0B4 /* Build configuration list for PBXNativeTarget "FinBuddy" */;
+			buildPhases = (
+				3AB97C8FC9633F448254BA5F /* Verify Dynatrace SwiftUI masking */,
+				D9FA3E566346BD85A7BC1DF1 /* Sources */,
+				C6D15AF2453C2F432173C22D /* Resources */,
+				C1EBABCF52FD0EBCCEF92AC2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FinBuddy;
+			packageProductDependencies = (
+				7175ACCD301D83978602F105 /* DynatraceSessionReplay */,
+				F3AC184E602EAD2085478242 /* FirebaseCore */,
+				3C20CAA15B5F5F17013312CD /* FirebaseAuth */,
+				06BA46C1A6AED2E8B10DD84F /* FirebaseFirestore */,
+				BEB840D48635CAF699ABD54E /* FirebaseStorage */,
+				FA951F2F397DE8B44143E8E5 /* GoogleSignIn */,
+				1134B558271BB30D79D7741F /* GoogleSignInSwift */,
+			);
+			productName = FinBuddy;
+			productReference = 815379C2350980E67DDEFDDB /* FinBuddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E2353D8C5DA4A9DD064E8B61 /* FinBuddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED7650355D6CAB4FD03A4078 /* Build configuration list for PBXNativeTarget "FinBuddyTests" */;
+			buildPhases = (
+				A29347484D4E3F82FFA1958A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				956FA38AABDD1F5CEE45EBCC /* PBXTargetDependency */,
+			);
+			name = FinBuddyTests;
+			packageProductDependencies = (
+			);
+			productName = FinBuddyTests;
+			productReference = 7BC6CA414BE31F6E48E20DA8 /* FinBuddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B39EA2C4C5114A8718452BC4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					20246F960608B463856321A5 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 5C49A28430DB0418397FC6B9;
+					};
+					5C49A28430DB0418397FC6B9 = {
+						ProvisioningStyle = Automatic;
+					};
+					E2353D8C5DA4A9DD064E8B61 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 534ABC2181371816F82715DB /* Build configuration list for PBXProject "FinBuddy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F59043C9BDFABA6B3AB0C47A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9BCCCD73D48EE11C75637EC7 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				99A76D0B5FE05B7C052A1DF0 /* XCRemoteSwiftPackageReference "swift-mobile-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5C49A28430DB0418397FC6B9 /* FinBuddy */,
+				E2353D8C5DA4A9DD064E8B61 /* FinBuddyTests */,
+				20246F960608B463856321A5 /* FinBuddyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6D15AF2453C2F432173C22D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93FBB89EBC44991F3747A190 /* Assets.xcassets in Resources */,
+				63DAFF72A74A33D51CC8E559 /* Buddy.png in Resources */,
+				AE60A51A929D05092BE6A36E /* Dynatrace.plist in Resources */,
+				72771F61023385AB56978746 /* FinBuddy-LICENSE.txt in Resources */,
+				9F937FFE4AC39F2780B2A634 /* FinVision-MIT.txt in Resources */,
+				CED9433F455013DD80DA9BE0 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3AB97C8FC9633F448254BA5F /* Verify Dynatrace SwiftUI masking */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Verify Dynatrace SwiftUI masking";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "bash \"$SRCROOT/scripts/dynatrace.sh\" check";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A29347484D4E3F82FFA1958A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24C28D5C77C0FB2A1E4B67AA /* FirebaseSyncTests.swift in Sources */,
+				5DFF93A55974CD85ED4C05F6 /* LedgerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9FA3E566346BD85A7BC1DF1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D53C0A1C078D499C690EBAB /* API.swift in Sources */,
+				BDF70295B604C28AE1F17DB6 /* Account.swift in Sources */,
+				F3EE67F794BF838EECEAB88F /* App.swift in Sources */,
+				36CC7FB847A8097DFEA01F3A /* Balance.swift in Sources */,
+				5A27C19C5D7B3AE54F67F652 /* Brand.swift in Sources */,
+				53D42B3E89B74C27A61B8701 /* CategoryIcons.swift in Sources */,
+				2BCB8ADC74B09E07FE2283EC /* Components.swift in Sources */,
+				9A1D50F9A2374B1480106FE2 /* Editor.swift in Sources */,
+				C6A72FD3D4880C793E7897E3 /* Home.swift in Sources */,
+				385EAAF739A9EFA0FC02D4A9 /* Ledger.swift in Sources */,
+				DE591CF0EF4619C37F2D6473 /* MoneyViews.swift in Sources */,
+				B85ABC18AF4ABF5DC3B4E26D /* Monitoring.swift in Sources */,
+				AE3495138416FCA20B0F2355 /* PersonalLedger.swift in Sources */,
+				EE834C602EF46DE4D252F5BD /* PlanViews.swift in Sources */,
+				2C9113F2507F241743D8DB65 /* Planning.swift in Sources */,
+				786EA7D19D72E4E50C2E2529 /* PrivateMode.swift in Sources */,
+				205F7C9E6210E34FD83976B7 /* Profiles.swift in Sources */,
+				2B181F8BFEA07B76D38093AD /* ReceiptScan.swift in Sources */,
+				9D2E1728D915B6FCE44C77BF /* Settings.swift in Sources */,
+				1946C216120D14B6EACBB8D2 /* SimulatorProfiles.swift in Sources */,
+				BB361C4A2E0B6335DC45F221 /* Store.swift in Sources */,
+				8C646E283C3B1D9406C0C7D4 /* Wire.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0C7FA2DBD020356A75259D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4927CB2168B84F889C18CDA /* FlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		956FA38AABDD1F5CEE45EBCC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5C49A28430DB0418397FC6B9 /* FinBuddy */;
+			targetProxy = 5BD94C641E5BC82BDC8DDE65 /* PBXContainerItemProxy */;
+		};
+		A120A165C827478EE454C2E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5C49A28430DB0418397FC6B9 /* FinBuddy */;
+			targetProxy = 77DD44601FEF5197051A0DC0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C58BB48BBE504D538733CF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "Midnight Classic";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = FinBuddy/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a receipt photo to suggest expense details for your review.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2B1C342D068FC6140CCDB586 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.FinBuddyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinBuddy.app/FinBuddy";
+			};
+			name = Debug;
+		};
+		365D427B38BFA75958D854AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.FinBuddyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FinBuddy;
+			};
+			name = Release;
+		};
+		54A80D7B0B0A1EC7EA33D785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7CC9D224D9E533C4F95FB983 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.FinBuddyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FinBuddy;
+			};
+			name = Debug;
+		};
+		90781D5953CCC05594ABD2A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.FinBuddyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinBuddy.app/FinBuddy";
+			};
+			name = Release;
+		};
+		993E9CE2E61B3C70E68966A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E0FFFF03258E626BC76D0438 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "Midnight Classic";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = FinBuddy/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a receipt photo to suggest expense details for your review.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = app.myfinbuddy.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		534ABC2181371816F82715DB /* Build configuration list for PBXProject "FinBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54A80D7B0B0A1EC7EA33D785 /* Debug */,
+				993E9CE2E61B3C70E68966A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		648A4F0204B07AF82BCCB1FD /* Build configuration list for PBXNativeTarget "FinBuddyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CC9D224D9E533C4F95FB983 /* Debug */,
+				365D427B38BFA75958D854AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D87D381857248F6DCDFA0B4 /* Build configuration list for PBXNativeTarget "FinBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C58BB48BBE504D538733CF9 /* Debug */,
+				E0FFFF03258E626BC76D0438 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ED7650355D6CAB4FD03A4078 /* Build configuration list for PBXNativeTarget "FinBuddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B1C342D068FC6140CCDB586 /* Debug */,
+				90781D5953CCC05594ABD2A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.3.0;
+			};
+		};
+		99A76D0B5FE05B7C052A1DF0 /* XCRemoteSwiftPackageReference "swift-mobile-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Dynatrace/swift-mobile-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.351.1;
+			};
+		};
+		9BCCCD73D48EE11C75637EC7 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = exactVersion;
+				version = 10.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		06BA46C1A6AED2E8B10DD84F /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		1134B558271BB30D79D7741F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9BCCCD73D48EE11C75637EC7 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		3C20CAA15B5F5F17013312CD /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		7175ACCD301D83978602F105 /* DynatraceSessionReplay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99A76D0B5FE05B7C052A1DF0 /* XCRemoteSwiftPackageReference "swift-mobile-sdk" */;
+			productName = DynatraceSessionReplay;
+		};
+		BEB840D48635CAF699ABD54E /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		F3AC184E602EAD2085478242 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 180E9582DB71EFC667224A62 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		FA951F2F397DE8B44143E8E5 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9BCCCD73D48EE11C75637EC7 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B39EA2C4C5114A8718452BC4 /* Project object */;
+}

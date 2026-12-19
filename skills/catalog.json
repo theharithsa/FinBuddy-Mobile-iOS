@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "service-ios",
+      "kind": "service",
+      "path": "skills/service-ios/SKILL.md",
+      "description": "Maintain, test, and package FinBuddy for iPhone, including SwiftUI, Google sign-in, Firebase sync, Private Mode, and Dynatrace monitoring.",
+      "dependsOn": []
+    }
+  ],
+  "services": [
+    {
+      "id": "ios",
+      "skillId": "service-ios",
+      "sourcePaths": [
+        "FinBuddy",
+        "FinBuddyTests",
+        "FinBuddyUITests",
+        "project.yml",
+        "FinBuddy.xcodeproj",
+        "scripts"
+      ],
+      "entrypoints": [
+        "FinBuddy/App.swift",
+        "FinBuddy/Store.swift"
+      ],
+      "owner": "theharithsa",
+      "status": "active",
+      "dependsOn": [],
+      "contracts": [
+        "README.md",
+        "project.yml"
+      ],
+      "testCommands": [
+        "bash scripts/test.sh",
+        "bash scripts/emulator.sh",
+        "TEST_RUNNER_FB_FIREBASE_EMULATORS=1 bash scripts/test.sh test -only-testing:FinBuddyUITests/FlowTests/testProfileSwitchAndRestore"
+      ],
+      "continuation": "skills/service-ios/continuation.md",
+      "lastReviewedRevision": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>DTXApplicationID</key>
+	<string>00000000-0000-0000-0000-000000000000</string>
+	<key>DTXAutoStart</key>
+	<false/>
+	<key>DTXBeaconURL</key>
+	<string>https://example.invalid/mbeacon</string>
+	<key>DTXStartupLoadBalancing</key>
+	<true/>
+	<key>DTXStartupWithGrailEnabled</key>
+	<true/>
+	<key>DTXSwiftUIEnableSessionReplayInstrumentation</key>
+	<true/>
+	<key>DTXSwiftUIEnableUserInteractionsInstrumentation</key>
+	<false/>
+	<key>DTXSwiftUIInstrumentSimulatorBuilds</key>
+	<true/>
+	<key>DTXUIActionNamePrivacy</key>
+	<true/>
+	<key>DTXUserOptIn</key>
+	<true/>
+</dict>
+</plist>

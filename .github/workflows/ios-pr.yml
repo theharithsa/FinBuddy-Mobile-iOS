@@ -1,0 +1,25 @@
+name: FinBuddy iOS pull requests
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  checks:
+    name: iOS source checks
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check Swift, project files and shell scripts
+        run: |
+          xcrun swiftc -frontend -parse FinBuddy/*.swift FinBuddyTests/*.swift FinBuddyUITests/*.swift
+          plutil -lint FinBuddy.xcodeproj/project.pbxproj FinBuddy/Info.plist Config/Dynatrace.example.plist
+          for script in scripts/*.sh; do bash -n "$script"; done
+      - name: Test ledger and planning calculations
+        run: |
+          xcrun swiftc FinBuddy/Ledger.swift FinBuddy/Planning.swift scripts/LedgerChecks.swift -o "$RUNNER_TEMP/ledger-checks"
+          "$RUNNER_TEMP/ledger-checks"
