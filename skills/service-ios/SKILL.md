@@ -67,3 +67,5 @@ Verify the signature, embedded profile, bundle version, configuration and compil
 The required iOS source checks job also runs selected ledger and private workspace journeys on an iOS 26 or later simulator. CI uses the staged app, the example Dynatrace plist and no Firebase or distribution credential. A passing simulator receipt covers the tests listed in the workflow. Use the separate authorized device, store and tenant checks for release evidence.
 
 For the simulator CI command, exclude GoogleService-Info.plist and disable Xcode’s debug preview dylib. This runs the offline source path with the existing example plist.
+
+The hosted simulator uses ad hoc signing for the private ledger and its Keychain boundary. The persistence test backgrounds the app and cold-launches it again before checking the saved balance.

@@ -45,7 +45,7 @@ jobs:
               raise SystemExit("No iOS 26 or later iPhone simulator is available")
           ')
           export FB_DESTINATION="platform=iOS Simulator,id=$device"
-          bash scripts/test.sh test CODE_SIGNING_ALLOWED=NO ENABLE_DEBUG_DYLIB=NO \
+          bash scripts/test.sh test CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= ENABLE_DEBUG_DYLIB=NO \
             EXCLUDED_SOURCE_FILE_NAMES=GoogleService-Info.plist \
             -resultBundlePath "$RUNNER_TEMP/FinBuddyCI.xcresult" \
             -only-testing:FinBuddyTests/LedgerTests/testPermissionsAndIdentifiers \
